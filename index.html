@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arkananta Muda</title>
+  <link rel="stylesheet" href="/ARKANANTA/aset/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <img src="/ARKANANTA/aset/img/logo.jpg" alt="Logo Arkananta" class="logo" />
+      <span class="org-name">Arkananta Muda</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#pengurus">Pengurus</a></li>
+        <li><a href="#acara">Acara</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+      </ul>
+    </nav>
+    <!-- Dark Mode Toggle -->
+    <label class="switch">
+      <input type="checkbox" id="darkModeToggle">
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <section id="beranda" class="hero-section">
+    <img src="/ARKANANTA/aset/img/Group 5.png" alt="Foto Arkananta Muda" class="hero-image" />
+    <div class="blur-banner"><h2>ARKANANTAMUDA</h2></div>
+  </section>
+
+  <section id="profil" class="profil-organisasi">
+    <div class="logo-area">
+      <img src="/ARKANANTA/aset/img/logo.jpg" alt="Logo Arkananta Muda" />
+      <h2>Karang Taruna Arkananta Muda</h2>
+      <p class="motto">Manggalai • Mengerti • Makarya</p>
+    </div>
+    <div class="visi-misi">
+      <h3>Visi</h3>
+      <p>Mewujudkan generasi muda yang berjiwa kepemimpinan, peduli terhadap lingkungan, dan berkontribusi aktif dalam masyarakat.</p>
+      <h3>Misi</h3>
+      <ul>
+        <li>Membumbuhkan jiwa kepemimpinan dan tanggung jawab sosial.</li>
+        <li>Meningkatkan kesadaran menjaga lingkungan.</li>
+        <li>Mengadakan kegiatan sosial, edukatif, dan budaya.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Pengurus -->
+  <section id="pengurus" class="profil-pengurus">
+    <div class="profil-header">
+      <h2>Struktur Pengurus</h2>
+      <p class="slogan">Manggalai • Meriti • Makarya</p>
+    </div>
+    <div class="pengurus-grid" id="pengurusGrid"></div>
+  </section>
+
+  <!-- Acara -->
+  <section id="acara" class="acara-section">
+    <h2>Susunan Acara</h2>
+    <div class="filter-form">
+      <input type="date" id="filterTanggal" />
+<input type="text" id="filterTagarAcara" placeholder="Cari judul atau tagar" />
+      <button onclick="filterAcara()">Temukan</button>
+    </div>
+    <div class="event-container">
+      <div class="acara-list" id="acaraList"></div>
+    </div>    
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="galeri-section">
+    <h2>Galeri Kegiatan</h2>
+    <div class="galeri-filter">
+      <input type="text" id="filterTagarGaleri" placeholder="Cari judul atau tagar" />
+      <button onclick="filterGaleri()">Cari</button>
+    </div>
+    <div class="galeri" id="galeriGrid"></div>
+
+    <div class="modal-preview" id="modalPreview">
+      <span class="close-btn" onclick="closeModal()">×</span>
+      <img id="modalImage" src="" alt="Preview" />
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="/ARKANANTA/aset/img/logo.jpg" alt="Logo Arkananta" />
+        <h3>Karang Taruna Arkananta Muda</h3>
+        <p class="slogan">Manggalai • Meriti • Makarya</p>
+      </div>
+      <div class="footer-info">
+        <h4>Alamat Desa</h4>
+        <p>Dusun Kebonagung, Desa X, Kecamatan Bawen, Kabupaten Semarang, Jawa Tengah 50661</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Kontak Admin</h4>
+        <p>📞 0812-3456-7890</p>
+        <p>📧 arkanantamuda@gmail.com</p>
+      </div>
+      <div class="footer-social">
+        <h4>Media Sosial</h4>
+        <ul>
+          <li><a href="https://instagram.com/arkanantamuda" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/arkanantamuda" target="_blank">Facebook</a></li>
+          <li><a href="https://tiktok.com/@arkanantamuda" target="_blank">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Arkananta Muda. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="/ARKANANTA/aset/Script.js"></script>
+</body>
+</html>

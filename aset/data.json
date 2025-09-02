@@ -1,0 +1,48 @@
+{
+  "pengurus": [
+    { "nama": "Dimas", "jabatan": "Ketua", "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfruGhWHQS7qqSeL-QRm5f1e_Q9C-5vbMvxw&s" },
+    { "nama": "Expa", "jabatan": "Wakil", "foto": "https://i.pinimg.com/236x/0f/41/39/0f413903461b08a98f3d4e94b231f4bd.jpg" },
+    { "nama": "Dea", "jabatan": "Sekretaris", "foto": "https://awsimages.detik.net.id/community/media/visual/2024/11/06/carmen-trainee-sm-entertainment-dari-indonesia.png?w=700&q=90" },
+    { "nama": "Fanny", "jabatan": "Bendahara", "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3rtla-ZJdttNesb0Do-U9oNXrqQBD0RAKYQ&s" }
+  ],
+  "acara": [
+  {
+    "judul": "Lomba 17 Agustus",
+    "tanggal": "2025-08-10", 
+    "deskripsi": "Acara lomba tahunan oleh siswa-siswi SMK.",
+    "tagar": ["lomba", "17", "agustus"],
+    "poster": "aset/img/Semarak-Lomba-17-Agustus-di-Panti-III-Yayasan-Sayap-Ibu-Cabang-D.I.Yogyakarta-1-1024x768.jpeg"
+  },
+  {
+    "judul": "Tirakatan",
+    "tanggal": "2025-08-16",
+    "deskripsi": "Doa Bersama",
+    "tagar": ["tirakatan", "doa", "bersama"],
+    "poster": "https://asset.kompas.com/crops/6vYnunchCVTUqTarvplAVt3uVH8=/0x0:0x0/1200x800/data/photo/2020/08/21/5f3f22eae80ec.jpg"
+  },
+  {
+    "judul": "Pemasangan Umbul-Umbul",
+    "tanggal": "2025-08-01",
+    "deskripsi": "Kegiatan pemasangan umbul-umbul untuk memeriahkan 17 Agustus.",
+    "tagar": ["pemasangan", "umbul", "umbul-umbul"],
+    "poster": "https://kalsel.kemenag.go.id/files/fotoberita/538489.jpg"
+  }
+],
+  "galeri": [
+  {
+    "judul": "Pentas Seni",
+    "tagar": "#kegiatan #pentas",
+    "gambar": "aset/img/_MG_3122.JPG",
+    "deskripsi": "Acara seni tahunan sekolah.",
+    "tanggal": "20 Agustus 2025"
+  },
+  {
+    "judul": "Lomba Olahraga",
+    "tagar": "#olahraga #kompetisi",
+    "gambar": "https://infopublik.id/assets/upload/headline//IMG-20250807-WA0073.jpg",
+    "deskripsi": "Pertandingan futsal antar kelas.",
+    "tanggal": "10 Agustus 2025"
+  }
+]
+
+}
